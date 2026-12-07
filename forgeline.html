@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Forgeline Labs — Offline-First Utility Apps for Android</title>
+<meta name="description" content="Forgeline Labs builds fast, private, offline-first utility apps for Android. No account, no cloud. Available on Google Play worldwide." />
+<meta name="keywords" content="Forgeline Labs, QR code scanner, PDF scanner, barcode scanner, utility apps, Android apps, offline apps, privacy apps" />
+<meta name="author" content="Forgeline Labs" />
+<meta name="theme-color" content="#060E0A" />
+<link rel="canonical" href="https://bruuhviiper-dev.github.io/forgeline.html" />
+<meta name="robots" content="index, follow" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Forgeline Labs" />
+<meta property="og:title" content="Forgeline Labs — Offline-First Utility Apps" />
+<meta property="og:description" content="Fast, private, offline-first utility apps for Android. No account, no cloud." />
+<meta property="og:url" content="https://bruuhviiper-dev.github.io/forgeline.html" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Forgeline Labs — Utility Apps for Android" />
+<meta name="twitter:description" content="Fast, private, offline-first utility apps. No account, no cloud." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Forgeline Labs",
+  "url": "https://bruuhviiper-dev.github.io/forgeline.html",
+  "description": "Offline-first utility apps for Android — private, fast, no account required.",
+  "email": "bruuhviiper@gmail.com"
+}
+</script>
+
+<style>
+:root{
+  --bg:#060E0A; --bg2:#0D1A10; --card:rgba(255,255,255,.045);
+  --card-h:rgba(255,255,255,.08); --border:rgba(255,255,255,.10);
+  --text:#EEF4F0; --muted:#8FA898; --brand:#16A34A; --brand2:#2563EB; --teal:#0D9488;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Inter",-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.brand-name{font-family:"Sora",sans-serif;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+
+/* HEADER */
+header{position:sticky;top:0;z-index:50;background:rgba(6,14,10,.80);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.15rem}
+.brand-logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#16A34A,#2563EB);display:grid;place-items:center;font-size:1.1rem;box-shadow:0 6px 20px rgba(22,163,74,.4);font-weight:900;color:#fff;font-family:"Sora",sans-serif;flex-shrink:0}
+.nav-links{display:flex;gap:28px}
+.nav-links a{color:var(--muted);font-weight:500;font-size:.95rem;transition:color .2s}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{padding:9px 16px;border-radius:999px;background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;font-weight:600;font-size:.9rem;box-shadow:0 6px 18px rgba(22,163,74,.35)}
+@media(max-width:720px){.nav-links{display:none}}
+
+/* HERO */
+.hero{position:relative;padding:92px 0 64px;text-align:center}
+.hero::before{content:"";position:absolute;inset:-20% 0 auto 0;height:640px;z-index:-1;
+  background:radial-gradient(620px 340px at 72% 8%,rgba(37,99,235,.22),transparent 70%),
+  radial-gradient(580px 320px at 24% 0%,rgba(22,163,74,.26),transparent 70%),
+  radial-gradient(500px 280px at 50% 30%,rgba(13,148,136,.12),transparent 70%)}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border-radius:999px;font-size:.82rem;font-weight:600;background:var(--card);border:1px solid var(--border);color:var(--muted);margin-bottom:24px}
+.dot{width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 10px #4ADE80}
+.hero h1{font-size:clamp(2.1rem,5.4vw,3.7rem);font-weight:800;line-height:1.08;margin-bottom:20px}
+.grad{background:linear-gradient(120deg,var(--brand) 0%,var(--brand2) 60%,var(--teal) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{max-width:640px;margin:0 auto 32px;color:var(--muted);font-size:clamp(1rem,2.4vw,1.18rem)}
+.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:999px;font-weight:600;font-size:1rem;transition:transform .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;box-shadow:0 10px 30px rgba(22,163,74,.4)}
+.btn-ghost{background:var(--card);border:1px solid var(--border);color:var(--text)}
+
+/* STATS */
+.stats{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:46px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px 26px;min-width:140px}
+.stat b{display:block;font-family:"Sora";font-size:1.7rem;font-weight:800;background:linear-gradient(120deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-size:.86rem}
+
+/* SECTION */
+section{padding:64px 0}
+.sec-head{text-align:center;max-width:620px;margin:0 auto 40px}
+.sec-head h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800;margin-bottom:12px}
+.sec-head p{color:var(--muted)}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.appcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:22px;transition:transform .18s,border-color .2s,background .2s}
+.appcard:hover{transform:translateY(-4px);border-color:rgba(22,163,74,.45);background:var(--card-h)}
+.appcard.soon{opacity:.55;pointer-events:none}
+.appcard .top{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.appcard img{width:62px;height:62px;border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.appcard .app-icon-placeholder{width:62px;height:62px;border-radius:16px;background:var(--card-h);border:1px dashed var(--border);display:grid;place-items:center;font-size:1.6rem;flex-shrink:0}
+.appcard .nm{font-family:"Sora";font-weight:700;font-size:1.03rem;line-height:1.2}
+.tag{display:inline-block;margin-top:5px;font-size:.73rem;font-weight:600;padding:3px 9px;border-radius:999px}
+.tag-tools{color:#4ADE80;background:rgba(22,163,74,.14)}
+.tag-soon{color:#94A3B8;background:rgba(148,163,184,.14)}
+.tag-new{color:#4ADE80;background:rgba(74,222,128,.16)}
+.appcard .desc{color:var(--muted);font-size:.9rem;flex:1;margin-bottom:16px}
+.appcard .get{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;font-weight:600;font-size:.93rem;transition:opacity .2s}
+.appcard .get:hover{opacity:.9}
+.appcard .get.disabled{background:var(--card-h);color:var(--muted);cursor:default}
+
+/* FEATURES */
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.fcard{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:26px}
+.fico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.4rem;background:linear-gradient(135deg,rgba(22,163,74,.22),rgba(37,99,235,.16));margin-bottom:14px}
+.fcard h3{font-size:1.1rem;margin-bottom:7px}
+.fcard p{color:var(--muted);font-size:.92rem}
+
+/* FOOTER */
+footer{border-top:1px solid var(--border);padding:48px 0 34px;margin-top:30px}
+.fgrid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:30px}
+.fbrand{max-width:300px}
+.fbrand .brand{margin-bottom:12px}
+.fbrand p{color:var(--muted);font-size:.9rem}
+.flinks{display:flex;gap:56px;flex-wrap:wrap}
+.flinks h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:14px}
+.flinks a{display:block;color:var(--text);font-size:.92rem;margin-bottom:10px;opacity:.85;transition:opacity .2s}
+.flinks a:hover{opacity:1}
+.copy{text-align:center;color:var(--muted);font-size:.84rem;border-top:1px solid var(--border);padding-top:24px}
+
+/* DIVIDER */
+.line-divider{height:1px;background:linear-gradient(90deg,transparent,var(--border),transparent);margin:4px 0}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="forgeline.html">
+      <div class="brand-logo">F</div>
+      <span class="brand-name">Forgeline <span style="color:var(--muted);font-weight:600">Labs</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#apps">Apps</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+      <a href="privacidade-scanforge.html">Privacy</a>
+    </nav>
+    <a class="nav-cta" href="https://play.google.com/store/search?q=forgeline&c=apps" target="_blank" rel="noopener">Google Play</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="badge"><span class="dot"></span> 2 apps live &nbsp;·&nbsp; 100% offline &nbsp;·&nbsp; No account</span>
+      <h1>Utility apps built<br><span class="grad">to respect your privacy</span></h1>
+      <p class="sub"><strong>Forgeline Labs</strong> builds fast, offline-first utility apps for Android — no account, no cloud, no tracking. Everything works on your device.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#apps">▼ See our apps</a>
+        <a class="btn btn-ghost" href="https://play.google.com/store/search?q=forgeline&c=apps" target="_blank" rel="noopener">Google Play Profile</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>2+</b><span>apps on Google Play</span></div>
+        <div class="stat"><b>100%</b><span>offline capable</span></div>
+        <div class="stat"><b>Zero</b><span>data collected</span></div>
+        <div class="stat"><b>Free</b><span>to download &amp; use</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apps">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Our apps</h2>
+        <p>Scanners, generators and tools — fast, private and offline-first.</p>
+      </div>
+      <div class="grid">
+
+        <!-- ScanForge -->
+        <article class="appcard">
+          <div class="top">
+            <img src="img/scanforge.png" alt="ScanForge" width="62" height="62" />
+            <div>
+              <div class="nm">ScanForge</div>
+              <span class="tag tag-tools">Scanner</span>
+              <span class="tag tag-new">New</span>
+            </div>
+          </div>
+          <p class="desc">PDF scanner powered by on-device OCR. Scan documents, whiteboards and receipts — no cloud, no uploads, full privacy.</p>
+          <a class="get" href="https://play.google.com/store/apps/details?id=com.forgelinelabs.scanforge" target="_blank" rel="noopener">
+            ▶ Get on Google Play
+          </a>
+        </article>
+
+        <!-- QRForge -->
+        <article class="appcard">
+          <div class="top">
+            <img src="img/qrforge.png" alt="QRForge" width="62" height="62" />
+            <div>
+              <div class="nm">QRForge</div>
+              <span class="tag tag-tools">Scanner</span>
+              <span class="tag tag-new">New</span>
+            </div>
+          </div>
+          <p class="desc">QR &amp; barcode scanner with instant detection. Generate QR codes for URLs, Wi-Fi, email and more — 100% offline.</p>
+          <a class="get" href="https://play.google.com/store/apps/details?id=com.forgelinelabs.qrforge" target="_blank" rel="noopener">
+            ▶ Get on Google Play
+          </a>
+        </article>
+
+        <!-- PDFForge — coming soon -->
+        <article class="appcard soon">
+          <div class="top">
+            <div class="app-icon-placeholder">📄</div>
+            <div>
+              <div class="nm">PDFForge</div>
+              <span class="tag tag-soon">Coming soon</span>
+            </div>
+          </div>
+          <p class="desc">PDF reader, editor and annotation tool. Highlight, sign and fill forms — all on-device.</p>
+          <div class="get disabled">Coming soon</div>
+        </article>
+
+        <!-- FileForge — coming soon -->
+        <article class="appcard soon">
+          <div class="top">
+            <div class="app-icon-placeholder">🗂️</div>
+            <div>
+              <div class="nm">FileForge</div>
+              <span class="tag tag-soon">Coming soon</span>
+            </div>
+          </div>
+          <p class="desc">File manager built for speed. Browse, move, compress and share files without ads.</p>
+          <div class="get disabled">Coming soon</div>
+        </article>
+
+        <!-- SignForge — coming soon -->
+        <article class="appcard soon">
+          <div class="top">
+            <div class="app-icon-placeholder">✍️</div>
+            <div>
+              <div class="nm">SignForge</div>
+              <span class="tag tag-soon">Coming soon</span>
+            </div>
+          </div>
+          <p class="desc">Draw, capture or type your signature and apply it to documents instantly.</p>
+          <div class="get disabled">Coming soon</div>
+        </article>
+
+        <!-- ReceiptForge — coming soon -->
+        <article class="appcard soon">
+          <div class="top">
+            <div class="app-icon-placeholder">🧾</div>
+            <div>
+              <div class="nm">ReceiptForge</div>
+              <span class="tag tag-soon">Coming soon</span>
+            </div>
+          </div>
+          <p class="desc">Scan receipts and track expenses offline. Export to CSV, no subscription needed.</p>
+          <div class="get disabled">Coming soon</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="features" style="background:linear-gradient(180deg,transparent,rgba(22,163,74,.04))">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Why Forgeline Labs</h2>
+        <p>Every app in the Forgeline line is built on the same principles.</p>
+      </div>
+      <div class="feat">
+        <div class="fcard"><div class="fico">📴</div><h3>Works offline</h3><p>Every core feature works without an internet connection. No server, no downtime.</p></div>
+        <div class="fcard"><div class="fico">🔒</div><h3>Private by design</h3><p>No analytics SDK, no account required. Your data stays on your device.</p></div>
+        <div class="fcard"><div class="fico">⚡</div><h3>Fast &amp; lightweight</h3><p>Under 80 MB per app. Instant startup, smooth on mid-range devices.</p></div>
+        <div class="fcard"><div class="fico">🌍</div><h3>Built for the world</h3><p>Available in Tier 1 and Tier 2 markets globally. UI in English, Spanish and Portuguese.</p></div>
+        <div class="fcard"><div class="fico">🆓</div><h3>Free to use</h3><p>Core features are always free. Upgrade to Pro to remove ads and unlock unlimited use.</p></div>
+        <div class="fcard"><div class="fico">🔁</div><h3>Regular updates</h3><p>Each app receives continued improvements. More features, more formats, more tools.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>About Forgeline Labs</h2>
+        <p>A focused line of utility apps built to do one thing well.</p>
+      </div>
+      <div style="max-width:680px;margin:0 auto;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:36px">
+        <p style="color:var(--muted);margin-bottom:16px">Forgeline Labs is an indie developer building a suite of offline-first Android utilities for users who value speed, privacy and simplicity. No accounts, no cloud sync, no unnecessary permissions.</p>
+        <p style="color:var(--muted);margin-bottom:16px">Every app in the line shares the same design system and privacy standards — so if you trust one Forgeline app, you can trust them all.</p>
+        <p style="color:var(--muted)">Questions or feedback: <a href="mailto:bruuhviiper@gmail.com" style="color:var(--brand)">bruuhviiper@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <a class="brand" href="forgeline.html">
+          <div class="brand-logo">F</div>
+          <span class="brand-name">Forgeline <span style="color:var(--muted);font-weight:600">Labs</span></span>
+        </a>
+        <p>Offline-first utility apps for Android — fast, private, no account required.</p>
+      </div>
+      <div class="flinks">
+        <div>
+          <h4>Forgeline</h4>
+          <a href="#apps">Apps</a>
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+        </div>
+        <div>
+          <h4>Apps</h4>
+          <a href="https://play.google.com/store/apps/details?id=com.forgelinelabs.scanforge" target="_blank" rel="noopener">ScanForge</a>
+          <a href="https://play.google.com/store/apps/details?id=com.forgelinelabs.qrforge" target="_blank" rel="noopener">QRForge</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="privacidade-scanforge.html">ScanForge Privacy</a>
+          <a href="privacidade-qrforge.html">QRForge Privacy</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="mailto:bruuhviiper@gmail.com">bruuhviiper@gmail.com</a>
+          <a href="https://play.google.com/store/search?q=forgeline&c=apps" target="_blank" rel="noopener">Google Play</a>
+        </div>
+      </div>
+    </div>
+    <div class="copy">&copy; <span id="yr"></span> Forgeline Labs &middot; All rights reserved.</div>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
