@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — CompressForge</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+         max-width: 740px; margin: 40px auto; padding: 0 20px;
+         color: #1a1a2e; line-height: 1.65; }
+  h1   { color: #D97706; }
+  h2   { color: #B45309; margin-top: 2em; }
+  a    { color: #D97706; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+  th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; font-size: 14px; }
+  th { background: #fffbeb; }
+  footer { margin-top: 3em; font-size: 13px; color: #888; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — CompressForge</h1>
+<p><strong>Last updated:</strong> December 10, 2026<br>
+<strong>Developer:</strong> Forgeline Labs · <a href="mailto:bruuhviiper@gmail.com">bruuhviiper@gmail.com</a></p>
+
+<h2>Summary</h2>
+<p>CompressForge does <strong>not</strong> collect, transmit, or store any personal data on external servers.
+All file compression operations (PDF and image) happen entirely on your device.</p>
+
+<h2>Data Stored on Your Device</h2>
+<p>CompressForge stores the following data <strong>locally on your device only</strong>:</p>
+<ul>
+  <li><strong>App preferences</strong> — theme mode (light/dark/system), onboarding status</li>
+  <li><strong>Daily compression count</strong> — tracks free-tier usage (resets daily), stored locally via SharedPreferences</li>
+  <li><strong>Pro entitlement cache</strong> — whether the user has an active Pro subscription, cached for up to 7 days offline</li>
+  <li><strong>Compressed output files</strong> — saved to the app's private documents directory on your device</li>
+</ul>
+<p>None of this data ever leaves your device.</p>
+
+<h2>Files You Process</h2>
+<p>PDF and image files you select are processed entirely on-device using local libraries
+(Syncfusion PDF SDK and the image package). Files are <strong>never uploaded</strong> to any server,
+cloud service, or third party.</p>
+
+<h2>Permissions Used</h2>
+<table>
+  <tr><th>Permission</th><th>Purpose</th></tr>
+  <tr><td>INTERNET</td><td>Required by Google Play Billing (in-app purchases) to verify subscriptions with Google's servers. No user files are transmitted.</td></tr>
+  <tr><td>READ_EXTERNAL_STORAGE (Android ≤ 12)</td><td>Allows the system file picker to access files on older Android versions. Access is granted by the user via the system picker dialog.</td></tr>
+</table>
+
+<h2>Third-Party SDKs</h2>
+<table>
+  <tr><th>SDK</th><th>Purpose</th><th>Data Collected</th></tr>
+  <tr><td>Google Play Billing (in_app_purchase)</td><td>Subscription and one-time purchase processing</td><td>Transaction data handled by Google Play. See <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>.</td></tr>
+  <tr><td>Syncfusion Flutter PDF (community)</td><td>PDF compression — runs 100% on-device</td><td>None</td></tr>
+  <tr><td>image (Dart package)</td><td>Image compression — runs 100% on-device</td><td>None</td></tr>
+</table>
+
+<h2>Children's Privacy</h2>
+<p>CompressForge does not knowingly collect personal information from children under 13.
+The app contains no advertising, social features, or account registration.</p>
+
+<h2>Changes to This Policy</h2>
+<p>If we update this policy, the new version will be posted at this URL with an updated date.
+Continued use of the app after changes constitutes acceptance of the revised policy.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy? Contact us at
+<a href="mailto:bruuhviiper@gmail.com">bruuhviiper@gmail.com</a>.</p>
+
+<footer>
+  CompressForge · Forgeline Labs · com.forgelinelabs.compressforge
+</footer>
+</body>
+</html>
