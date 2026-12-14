@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<!-- Privacy Policy - ImageForge - Forgeline Labs -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — ImageForge | Forgeline Labs</title>
+<meta name="description" content="Privacy Policy for ImageForge (com.forgelinelabs.imageforge) by Forgeline Labs.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://bruuhviiper-dev.github.io/privacidade-imageforge.html">
+<meta name="theme-color" content="#059669">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--c1:#059669;--c2:#10B981;--bg:#0e1015;--card:#171a22;--txt:#e8eaf0;--mut:#a2a8ba;--line:#242835}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--c2)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.25}
+header.top{padding:16px 0;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:700;font-size:15px;color:var(--txt);text-decoration:none}
+.brand b{background:linear-gradient(135deg,var(--c1),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav a{color:var(--mut);font-size:14px;margin-left:18px;text-decoration:none}
+main{padding:40px 0 60px}
+h1{font-size:clamp(26px,4vw,34px);font-weight:800;margin-bottom:6px}
+.upd{color:var(--mut);font-size:14px;margin-bottom:26px}
+h2{font-size:20px;font-weight:700;margin:28px 0 10px}
+p{color:var(--mut);font-size:16px;margin-bottom:12px}
+p strong,li strong{color:var(--txt)}
+ul{color:var(--mut);font-size:16px;margin:0 0 12px 22px}
+li{margin-bottom:6px}
+table{width:100%;border-collapse:collapse;margin:12px 0 20px;font-size:15px}
+th,td{border:1px solid var(--line);padding:10px 14px;text-align:left;color:var(--mut)}
+th{background:var(--card);color:var(--txt);font-weight:600}
+footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:var(--mut);font-size:13.5px}
+footer a{color:var(--mut)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><b>Forgeline</b> Labs</a>
+  <nav><a href="index.html">Apps</a></nav>
+</div></header>
+
+<main class="wrap">
+  <h1>Privacy Policy</h1>
+  <p class="upd"><strong>ImageForge</strong> (com.forgelinelabs.imageforge) · Forgeline Labs · Last updated December 2026.</p>
+
+  <p>ImageForge does <strong>not</strong> collect, transmit, or store any personal data on external servers.
+  All image processing operations (resize, compress, rotate, convert, PDF export) happen entirely on your device.</p>
+
+  <h2>Data Stored on Your Device</h2>
+  <p>ImageForge stores the following data <strong>locally on your device only</strong>:</p>
+  <ul>
+    <li><strong>App preferences</strong> — theme mode, onboarding status</li>
+    <li><strong>Daily operation count</strong> — tracks free-tier usage (resets daily), stored via SharedPreferences</li>
+    <li><strong>Pro entitlement cache</strong> — whether you have an active Pro subscription, cached up to 7 days offline</li>
+    <li><strong>Processed output files</strong> — saved to the app's private documents directory on your device</li>
+    <li><strong>Operation history</strong> — list of recent operations in a local SQLite database; never leaves your device</li>
+  </ul>
+  <p>None of this data ever leaves your device.</p>
+
+  <h2>Files You Process</h2>
+  <p>Images you select are processed entirely on-device using the <em>image</em> and <em>pdf</em> Dart packages.
+  Your files are <strong>never uploaded</strong> to any server, cloud service, or third party.</p>
+
+  <h2>Permissions</h2>
+  <table>
+    <tr><th>Permission</th><th>Purpose</th></tr>
+    <tr><td>INTERNET</td><td>Required by Google Play Billing to verify subscriptions. No user files are transmitted.</td></tr>
+    <tr><td>READ_EXTERNAL_STORAGE (Android ≤ 12)</td><td>Allows the system image picker on older Android versions. Access is user-granted via system dialog.</td></tr>
+    <tr><td>READ_MEDIA_IMAGES (Android 13+)</td><td>Allows the system image picker on Android 13 and above. Access is user-granted via system dialog.</td></tr>
+    <tr><td>POST_NOTIFICATIONS</td><td>Android 13+ only — optional tip notifications.</td></tr>
+  </table>
+
+  <h2>Third-Party SDKs</h2>
+  <table>
+    <tr><th>SDK</th><th>Purpose</th><th>Data Collected</th></tr>
+    <tr><td>Google Play Billing</td><td>Subscription and one-time purchase processing</td><td>Handled by Google Play. See <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>.</td></tr>
+    <tr><td>image (Dart package)</td><td>Image resize, compress, rotate, convert — 100% on-device</td><td>None</td></tr>
+    <tr><td>pdf (Dart package)</td><td>Image-to-PDF conversion — 100% on-device</td><td>None</td></tr>
+    <tr><td>flutter_local_notifications</td><td>Optional tip notifications — scheduled locally</td><td>None</td></tr>
+  </table>
+
+  <h2>Children's Privacy</h2>
+  <p>ImageForge does not knowingly collect personal information from children under 13.
+  The app contains no advertising, social features, or account registration.</p>
+
+  <h2>Changes</h2>
+  <p>If we update this policy, the new version will be posted at this URL with an updated date.
+  Continued use of the app constitutes acceptance of the revised policy.</p>
+
+  <h2>Contact</h2>
+  <p>Questions? Email <a href="mailto:bruuhviiper@gmail.com">bruuhviiper@gmail.com</a>.</p>
+</main>
+
+<footer><div class="wrap">
+  ImageForge · Forgeline Labs · com.forgelinelabs.imageforge
+</div></footer>
+</body>
+</html>
